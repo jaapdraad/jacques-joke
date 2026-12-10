@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jacques Jokes - Programming Humor Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        main {
+            padding: 40px;
+        }
+
+        .joke-section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .joke-section:last-child {
+            border-bottom: none;
+        }
+
+        .joke-section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .joke-section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .joke-content {
+            background: #f9f9f9;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+
+        .joke-content h3 {
+            color: #764ba2;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .joke-content blockquote {
+            font-style: italic;
+            color: #555;
+            margin: 10px 0;
+            padding: 10px 0;
+            border-left: 3px solid #764ba2;
+            padding-left: 15px;
+        }
+
+        code {
+            background: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #c92a2a;
+        }
+
+        .feature-truth {
+            background: #f0f7ff;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #667eea;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+            white-space: pre-wrap;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .closing {
+            text-align: center;
+            padding: 30px 20px;
+            background: #f9f9f9;
+            border-top: 2px solid #f0f0f0;
+            margin-top: 40px;
+            font-style: italic;
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            .joke-section h2 {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>😂 Jacques Jokes</h1>
+            <p>Programming Humor to Brighten Your Day</p>
+        </header>
+
+        <main>
+            <!-- Classic Developer Joke -->
+            <section class="joke-section">
+                <h2>🐛 The Classic Developer Joke</h2>
+                <img src="https://i.imgflip.com/2wq0t.jpg" alt="Programmer joke about bugs">
+                <div class="joke-content">
+                    <p><strong>Why do programmers prefer dark mode?</strong></p>
+                    <p style="margin-top: 10px; font-size: 1.1em;"><strong>Because light attracts bugs!</strong> 🐛💡</p>
+                </div>
+            </section>
+
+            <!-- Bonus Dad Jokes -->
+            <section class="joke-section">
+                <h2>😄 Bonus Dad Jokes from the Dev World</h2>
+
+                <div class="joke-content">
+                    <h3>Joke #1</h3>
+                    <blockquote>A SQL query walks into a bar, walks up to two tables and asks in a loud voice... "Can I join you?"</blockquote>
+                </div>
+
+                <div class="joke-content">
+                    <h3>Joke #2</h3>
+                    <p><strong>Why did the developer go broke?</strong></p>
+                    <p style="margin-top: 10px;">Because he used up all his <code>cache</code>! 💸</p>
+                </div>
+
+                <div class="joke-content">
+                    <h3>Joke #3</h3>
+                    <p><strong>How many programmers does it take to change a light bulb?</strong></p>
+                    <p style="margin-top: 10px;">None, that's a hardware problem! 🔧</p>
+                </div>
+            </section>
+
+            <!-- Ultimate Programming Truth -->
+            <section class="joke-section">
+                <h2>🎯 The Ultimate Programming Truth</h2>
+                <div class="feature-truth">Feature requested:  ✅
+Feature designed:   ⏳
+Feature built:      ⏳
+Feature tested:     ⏳
+Feature deployed:   ⏳
+Feature forgotten:  ✅ (Shipped it!)</div>
+            </section>
+
+            <!-- Closing -->
+            <div class="closing">
+                🔍 <strong>Remember:</strong> Debugging is like being a detective in a crime drama, except you're also the murderer. 😅
+            </div>
+        </main>
+
+        <footer>
+            <p>Jacques Jokes Collection • <a href="https://github.com/jaapdraad/jacques-joke">View on GitHub</a></p>
+            <p style="margin-top: 10px;">Made with ❤️ and lots of laughs</p>
+        </footer>
+    </div>
+</body>
+</html>
